@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Monank Pastakia | Senior SDET Portfolio</title>
+  <meta name="description" content="Senior SDET with 12+ years in test automation: Playwright, Cypress, Selenium, Appium, API, performance (k6, Locust) and accessibility testing, plus data-migration validation. Experience by client, 23 demoed GitHub frameworks and downloadable resume.">
+  <meta property="og:title" content="Monank Pastakia | Senior SDET">
+  <meta property="og:description" content="12+ years of test automation, QE strategy and data-quality engineering across wealth management, healthcare, telecom, retail and energy.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://monankpastakia.github.io/">
+  <meta property="og:image" content="https://monankpastakia.github.io/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#6d5ef0">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='28' fill='%236d5ef0'/%3E%3Ctext x='50' y='66' font-size='54' text-anchor='middle' fill='white' font-family='Arial' font-weight='700'%3EM%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    // apply saved theme before paint (no flash)
+    try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (_) {}
+  </script>
+</head>
+<body>
+  <a class="sr" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <a class="logo" href="#top" id="logo"></a>
+    <nav class="links" id="nav-links" aria-label="Primary">
+      <a href="#about">About</a><a href="#experience">Experience</a><a href="#stories">Case studies</a>
+      <a href="#pipeline">CI/CD</a><a href="#ai-qe">AI &amp; modern QE</a><a href="#skills">Skills</a><a href="#resume">Resume</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions"><button class="icon-btn" id="theme" aria-label="Toggle dark / light theme">◐</button><button class="icon-btn menu-btn" id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">☰</button></div>
+  </header>
+
+  <main id="main">
+    <div class="wrap" id="top">
+      <!-- HERO -->
+      <section class="hero" id="hero">
+        <div class="hero-head">
+          <figure class="hero-photo"><img src="assets/img/profile.webp" alt="Portrait of Monank Pastakia" width="200" height="200" fetchpriority="high"></figure>
+          <div class="hero-id">
+            <span class="eyebrow"><i></i> <span id="h-eyebrow"></span></span>
+            <h1 id="h-name">Hi, I'm <span class="grad-text">Monank Pastakia</span></h1>
+            <p class="hero-title" id="h-title">Senior SDET | Test Automation &amp; Quality Engineering</p>
+          </div>
+        </div>
+        <p class="role" id="h-role">Senior SDET with 12+ years building scalable test automation frameworks, CI/CD quality gates and data-validation pipelines for enterprise teams.</p>
+        <p class="hero-impact"><strong>23 frameworks across 10 client engagements</strong> — one quality system spanning UI, API, mobile, performance, data and AI validation.</p>
+        <div class="cta">
+          <details class="menu">
+            <summary class="btn primary">⬇ Download Resume</summary>
+            <div class="pop">
+              <button data-dl="pdf">PDF (print-ready)</button>
+              <button data-dl="docx">Word (.doc / .docx)</button>
+            </div>
+          </details>
+          <a class="btn" href="#experience">See my work by client</a>
+          <a class="btn" id="h-gh" href="#projects">GitHub</a>
+          <a class="btn" id="h-li" href="#contact">LinkedIn</a>
+        </div>
+        <div class="grid stats" id="stats"></div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about">
+        <div class="sec-head"><small>About</small><h2>Quality as an engineering discipline</h2></div>
+        <div class="grid bento">
+          <div class="card glow reveal" id="about-card"></div>
+          <div class="card reveal"><h3>What I bring to a delivery team</h3>
+            <div class="chips" id="about-chips"></div></div>
+        </div>
+      </section>
+
+      <!-- EXPERIENCE (employer -> client engagements, expandable) -->
+      <section id="experience">
+        <div class="sec-head"><small>Experience</small><h2>Work by client engagement</h2>
+          <p class="note" style="margin:.5rem 0 0">Open a client to see the project, stack and what I delivered. Filter by capability to see where I've used it.</p></div>
+        <div class="toolbar">
+          <div class="chips" id="filters" role="group" aria-label="Filter engagements by capability"></div>
+          <div class="row">
+            <button class="btn small" id="expand">Expand all</button>
+            <button class="btn small" id="collapse">Collapse all</button>
+          </div>
+        </div>
+        <p class="note" id="filter-status" role="status" aria-live="polite" hidden style="margin:.5rem 0"></p>
+        <div class="timeline" id="timeline"></div>
+      </section>
+
+      <!-- DASHBOARD (derived from the data above) -->
+      <section id="dashboard">
+        <div class="sec-head"><small>Quality Engineering Dashboard</small><h2>12 years at a glance</h2>
+          <p class="note" style="margin:.5rem 0 0">Generated from the experience above: nothing here is hand-typed, so it always matches the resume.</p></div>
+        <div class="grid kpis" id="kpis"></div>
+        <div class="card reveal" style="margin-top:1rem"><h3>Career timeline by engagement</h3><div id="gantt"></div></div>
+        <div class="card reveal" style="margin-top:1rem"><h3>Capability matrix: where each skill was applied</h3>
+          <div style="overflow-x:auto" id="matrix"></div></div>
+      </section>
+
+      <!-- CASE STUDIES -->
+      <section id="stories">
+        <div class="sec-head"><small>Case studies</small><h2>Problem → approach → outcome</h2>
+          <p class="note" style="margin:.5rem 0 0">Outcomes stay visible first; open the interactive artifact to inspect how the quality signal moves from test to release.</p></div>
+        <div class="grid bento" id="stories-grid"></div>
+        <figure class="card artifact-card reveal" aria-labelledby="artifact-title">
+          <div class="artifact-copy">
+            <p class="artifact-kicker">Interactive artifact</p>
+            <h3 id="artifact-title">A quality signal that travels with the build</h3>
+            <p class="note">Select a layer to see the evidence a recruiter or delivery team can inspect: execution, diagnostics, reporting or release gates.</p>
+            <div class="artifact-tabs" role="tablist" aria-label="Quality pipeline layers">
+              <button class="chip artifact-tab on" type="button" role="tab" aria-selected="true" aria-controls="artifact-panel" data-artifact="execution">Execution</button>
+              <button class="chip artifact-tab" type="button" role="tab" aria-selected="false" aria-controls="artifact-panel" data-artifact="evidence">Evidence</button>
+              <button class="chip artifact-tab" type="button" role="tab" aria-selected="false" aria-controls="artifact-panel" data-artifact="release">Release gate</button>
+            </div>
+            <p class="artifact-panel" id="artifact-panel" role="tabpanel">Playwright, Appium, API and performance suites run in CI across the layers that matter to the product.</p>
+          </div>
+          <svg class="artifact-diagram" viewBox="0 0 560 180" role="img" aria-label="Interactive quality engineering pipeline from tests to release">
+            <defs><linearGradient id="artifact-grad" x1="0" x2="1"><stop offset="0" stop-color="var(--accent)"/><stop offset="1" stop-color="var(--accent-2)"/></linearGradient></defs>
+            <path class="artifact-line" d="M62 90H180M198 90H316M334 90H452"/>
+            <g class="artifact-node active" data-artifact-node="execution"><rect x="12" y="55" width="100" height="70" rx="16"/><text x="62" y="86">Test</text><text x="62" y="105">execution</text></g>
+            <g class="artifact-node" data-artifact-node="evidence"><rect x="148" y="55" width="100" height="70" rx="16"/><text x="198" y="86">Evidence</text><text x="198" y="105">&amp; diagnostics</text></g>
+            <g class="artifact-node" data-artifact-node="evidence"><rect x="284" y="55" width="100" height="70" rx="16"/><text x="334" y="86">Automation /</text><text x="334" y="105">QA dashboard</text></g>
+            <g class="artifact-node" data-artifact-node="release"><rect x="420" y="55" width="128" height="70" rx="16"/><text x="484" y="86">CI quality</text><text x="484" y="105">gate</text></g>
+          </svg>
+        </figure>
+      </section>
+
+      <!-- AI & MODERN QE -->
+      <section id="ai-qe">
+        <div class="sec-head"><small>AI &amp; modern QE</small><h2>Testing the system — and the intelligence inside it</h2>
+          <p class="note" style="margin:.5rem 0 0">A practical layer for teams shipping AI features: observable, evaluable and safe by design.</p></div>
+        <div class="grid ai-grid">
+          <article class="card ai-feature glow reveal"><span class="ai-mark" aria-hidden="true">◎</span><h3>LLM evaluation</h3><p>Validate generated content for accuracy, consistency, brand tone, safety and Responsible AI requirements — not just whether a page rendered.</p><a class="btn small" href="#mondelez-experience">See AI validation work</a></article>
+          <article class="card ai-feature reveal"><span class="ai-mark" aria-hidden="true">⌘</span><h3>MCP-enabled workflows</h3><p>Use Model Context Protocol tooling to design, run and analyze tests with a clear human review step and traceable evidence.</p><a class="btn small" href="#projects">Explore MCP demos</a></article>
+          <article class="card ai-feature reveal"><span class="ai-mark" aria-hidden="true">↗</span><h3>Modern quality signals</h3><p>Bring test results, flaky-test health, locator diagnostics, accessibility scans and performance thresholds into one delivery conversation.</p><a class="btn small" href="#stories">Inspect the pipeline</a></article>
+        </div>
+      </section>
+
+      <!-- CI/CD PIPELINE HUB -->
+      <section id="pipeline">
+        <div class="sec-head"><small>CI/CD architecture</small><h2>One reusable pipeline, seven test stacks</h2>
+          <p class="note" style="margin:.5rem 0 0">Built in <b>github-actions-sdet-pipeline</b>: each framework repo keeps a ~30-line caller; quality gates, reporting and the portfolio-wide dashboard live in one shared hub, all on private repositories.</p></div>
+        <figure class="card pipe-card reveal" aria-labelledby="pipe-title">
+          <div class="pipe-top">
+            <div>
+              <p class="artifact-kicker">Interactive workflow</p>
+              <h3 id="pipe-title">From commit to a release signal</h3>
+            </div>
+            <div class="artifact-tabs" role="tablist" aria-label="Pipeline views">
+              <button class="chip pipe-tab on" type="button" role="tab" aria-selected="true" aria-controls="pipe-panel" data-pipe="run">Single run</button>
+              <button class="chip pipe-tab" type="button" role="tab" aria-selected="false" aria-controls="pipe-panel" data-pipe="view">Portfolio view</button>
+              <button class="chip pipe-tab" type="button" role="tab" aria-selected="false" aria-controls="pipe-panel" data-pipe="evidence">Evidence</button>
+            </div>
+          </div>
+          <div class="pipe-scroll"><svg class="pipe-diagram" viewBox="0 0 900 310" role="img" aria-label="Workflow diagram: project repositories call one reusable GitHub Actions workflow with quality gate, automated tests and summary jobs; a weekly orchestrator builds a portfolio-wide dashboard"><defs><marker id="pipe-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="pipe-head"/></marker></defs><text x="15" y="22" class="pipe-label">PER-REPO PIPELINE</text><text x="15" y="196" class="pipe-label">PORTFOLIO ORCHESTRATION &amp; EVIDENCE</text><path class="pipe-line" data-flows="run" d="M165 75H195" marker-end="url(#pipe-arrow)"/><path class="pipe-line" data-flows="run" d="M345 75H375" marker-end="url(#pipe-arrow)"/><path class="pipe-line" data-flows="run" d="M525 75H555" marker-end="url(#pipe-arrow)"/><path class="pipe-line" data-flows="run" d="M705 75H735" marker-end="url(#pipe-arrow)"/><path class="pipe-line" data-flows="view" d="M90 210V112" marker-end="url(#pipe-arrow)"/><path class="pipe-line" data-flows="view" d="M165 245H195" marker-end="url(#pipe-arrow)"/><path class="pipe-line" data-flows="evidence" d="M630 110V210" marker-end="url(#pipe-arrow)"/><path class="pipe-line" data-flows="evidence" d="M630 160H450V210" marker-end="url(#pipe-arrow)"/><path class="pipe-line" data-flows="evidence" d="M810 110V210" marker-end="url(#pipe-arrow)"/><g class="artifact-node pipe-node" data-flows="run view"><rect x="15" y="40" width="150" height="70" rx="14"/><text x="90" y="70">Project repos</text><text x="90" y="88" class="sub">ci.yml · ~30 lines</text></g><g class="artifact-node pipe-node" data-flows="run"><rect x="195" y="40" width="150" height="70" rx="14"/><text x="270" y="70">Reusable workflow</text><text x="270" y="88" class="sub">sdet-pipeline.yml</text></g><g class="artifact-node pipe-node" data-flows="run"><rect x="375" y="40" width="150" height="70" rx="14"/><text x="450" y="70">Quality gate</text><text x="450" y="88" class="sub">lint · typecheck · unit</text></g><g class="artifact-node pipe-node" data-flows="run evidence"><rect x="555" y="40" width="150" height="70" rx="14"/><text x="630" y="70">Automated tests</text><text x="630" y="88" class="sub">real suite · reports</text></g><g class="artifact-node pipe-node" data-flows="run evidence view"><rect x="735" y="40" width="150" height="70" rx="14"/><text x="810" y="70">Pipeline summary</text><text x="810" y="88" class="sub">always runs</text></g><g class="artifact-node pipe-node" data-flows="view"><rect x="15" y="210" width="150" height="70" rx="14"/><text x="90" y="240">Portfolio dashboard</text><text x="90" y="258" class="sub">weekly cron + manual</text></g><g class="artifact-node pipe-node" data-flows="view"><rect x="195" y="210" width="150" height="70" rx="14"/><text x="270" y="240">DASHBOARD.md</text><text x="270" y="258" class="sub">all repos, one view</text></g><g class="artifact-node pipe-node" data-flows="evidence"><rect x="375" y="210" width="150" height="70" rx="14"/><text x="450" y="240">Artifacts</text><text x="450" y="258" class="sub">results · reports</text></g><g class="artifact-node pipe-node" data-flows="evidence"><rect x="555" y="210" width="150" height="70" rx="14"/><text x="630" y="240">Dashboard snapshot</text><text x="630" y="258" class="sub">headless Chromium PNGs</text></g><g class="artifact-node pipe-node" data-flows="evidence"><rect x="735" y="210" width="150" height="70" rx="14"/><text x="810" y="240">Run Summary page</text><text x="810" y="258" class="sub">Mermaid flow · pass rate</text></g></svg></div>
+          <p class="artifact-panel" id="pipe-panel" role="tabpanel">A project repo calls the shared reusable workflow. A fast quality gate (install, lint/typecheck, unit) stops bad builds early; the real suite then runs, and a summary job always publishes the result, even when tests are red.</p>
+          <div class="pipe-stats">
+            <div><b class="grad-text">7</b><span>repos on one workflow</span></div>
+            <div><b class="grad-text">3</b><span>jobs: gate · tests · summary</span></div>
+            <div><b class="grad-text">~30</b><span>lines per project caller</span></div>
+            <div><b class="grad-text">0</b><span>public Pages, fully private</span></div>
+          </div>
+          <div class="chips" style="margin-top:1rem"><span class="chip core">GitHub Actions</span><span class="chip core">Reusable workflows</span><span class="chip core">Composite actions</span><span class="chip core">Node · Python · Java · k6 stacks</span><span class="chip core">Artifacts &amp; caching</span><span class="chip core">Quality gates</span><span class="chip core">Mermaid reporting</span></div>
+        </figure>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills">
+        <div class="sec-head"><small>Skills</small><h2>Toolbox</h2></div>
+        <div class="grid bento" id="skills-grid"></div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects">
+        <div class="sec-head"><small>GitHub</small><h2>Proof, split by the problem it solves</h2>
+          <p class="note" style="margin:.5rem 0 0">Two tracks make the portfolio scannable: dependable execution frameworks first, then the agents and tooling that remove QE bottlenecks around them.</p></div>
+        <div class="project-tracks">
+          <details class="project-track card reveal">
+            <summary class="project-track-summary">
+              <span class="track-index" aria-hidden="true">01</span>
+              <span class="track-head"><span><strong>Core test automation frameworks</strong><small>High-reliability execution across web, mobile, API, performance and accessibility.</small></span></span>
+              <span class="track-signals" aria-label="Core framework signals"><span class="chip core">CI/CD ready</span><span class="chip core">Parallel runs</span><span class="chip core">Reports &amp; diagnostics</span><span class="chip core">Stable suites</span></span>
+              <span class="track-chevron" aria-hidden="true">▾</span>
+            </summary>
+            <div class="project-track-body"><div class="track-summary" id="frameworks-summary"></div><div class="track-cards" id="frameworks-grid"></div></div>
+          </details>
+          <details class="project-track card tooling-track reveal" open>
+            <summary class="project-track-summary">
+              <span class="track-index" aria-hidden="true">02</span>
+              <span class="track-head"><span><strong>AI agents, MCP servers &amp; QE tooling</strong><small>Shift-left design, engineering visibility, and automation around the manual work teams feel every sprint.</small></span></span>
+              <span class="track-chevron" aria-hidden="true">▾</span>
+            </summary>
+            <div class="project-track-body">
+              <div class="tooling-spotlight"><strong>Shift-left test design</strong><span>Jira story → AI-drafted test cases → human review → approved test plan</span></div>
+              <div class="tooling-spotlight"><strong>Engineering visibility</strong><span>Jira backlog and sprint/DSU data → risk signals and actionable team insight</span></div>
+              <div class="track-summary" id="tooling-summary"></div><div class="track-cards" id="tooling-grid"></div>
+            </div>
+          </details>
+        </div>
+        <div class="grid bento" id="projects-grid"></div>
+        <p class="note" id="gh-note"></p>
+        <div class="card contrib reveal" id="contrib" hidden></div>
+      </section>
+
+      <!-- RESUME -->
+      <section id="resume">
+        <div class="sec-head"><small>Resume</small><h2>Take it with you</h2></div>
+        <div class="card glow reveal row" style="justify-content:space-between">
+          <div><h3>ATS-friendly, single-column resume</h3>
+            <p class="note" style="margin:.3rem 0 0">Same content as this site - PDF for reading, Word for editing.</p></div>
+          <div class="row">
+            <button class="btn primary" data-dl="pdf">⬇ PDF</button>
+            <button class="btn" data-dl="docx">⬇ Word</button>
+            <a class="btn" href="resume.html" target="_blank" rel="noopener">View online</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact">
+        <div class="card contact glow reveal">
+          <h2>Need a test automation lead who ships?</h2>
+          <p class="note" style="margin:.8rem 0 1.5rem">Open to conversations about SDET and QE roles.</p>
+          <div class="row" style="justify-content:center">
+            <a class="btn primary" id="c-li" href="#">💬 LinkedIn</a>
+            <a class="btn" id="c-mail" href="#" hidden>✉ Email me</a>
+            <a class="btn" id="c-gh" href="#">GitHub</a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="wrap">
+    <p>© <span id="yr">2026</span> <span id="f-name">Monank Pastakia</span> · Built with plain HTML/CSS/JS.<br>
+    Privacy: this site uses cookie-free, aggregate analytics and records which resume formats are downloaded. Browsers sending Do-Not-Track are not counted.</p>
+  </footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/resume-data.js"></script>
+  <script src="assets/js/tracking.js"></script>
+  <script src="assets/js/resume-export.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
